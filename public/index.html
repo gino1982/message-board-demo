@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡易留言板</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>留言板</h1>
+        
+        <div class="form-container">
+            <h2>新增留言</h2>
+            <form id="messageForm">
+                <div class="form-group">
+                    <label for="name">暱稱</label>
+                    <input type="text" id="name" name="name" required placeholder="請輸入您的暱稱">
+                </div>
+                <div class="form-group">
+                    <label for="content">留言內容</label>
+                    <textarea id="content" name="content" required placeholder="請輸入留言內容" rows="4"></textarea>
+                </div>
+                <button type="submit">送出留言</button>
+            </form>
+        </div>
+
+        <div class="messages-container">
+            <h2>最新留言</h2>
+            <div id="messagesList">
+                <!-- Messages will be loaded here -->
+                <p class="loading">載入中...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
